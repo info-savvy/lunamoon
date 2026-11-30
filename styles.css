@@ -424,3 +424,11 @@ body { padding-bottom: 76px; }
 @media (max-width: 899px) { .hero--busy::after { background: linear-gradient(180deg, rgba(5,31,44,.15) 0%, rgba(5,31,44,.55) 35%, rgba(5,31,44,.7) 100%); } }
 
 @media (max-width: 899px) { .tabs { flex-wrap: wrap; overflow-x: visible; } }
+
+/* Homepage imagery update, 30 Nov 2026 */
+.exp .ph video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.feat .ph { margin-bottom: 8px; }
+@media (min-width: 900px) {
+  .feats--img { grid-template-columns: calc((100% - 128px)/3 + 32px) calc((100% - 128px)/3 + 64px) calc((100% - 128px)/3 + 32px); }
+  .feats--img .feat:last-child { padding-right: 0; }
+}
